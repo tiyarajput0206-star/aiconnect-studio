@@ -1,0 +1,25 @@
+/* The demo shop page behind the module in the preview. */
+html, body { margin: 0; }
+body { background: var(--aic-ground, #f6f7f9); color: var(--aic-ink, #0b0d12); font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; }
+
+.shop { max-width: 1080px; margin: 0 auto; padding: 0 24px 48px; }
+.shop-head { display: flex; align-items: center; justify-content: space-between; padding: 18px 0; border-bottom: 1px solid var(--aic-border, #e6e8ec); }
+.shop-logo { font-weight: 700; font-size: 18px; }
+.shop-head nav { display: flex; gap: 20px; color: var(--aic-muted, #5e636d); font-size: 14px; }
+.shop-hero { padding: 40px 0 24px; }
+.shop-hero h1 { font-size: clamp(26px, 4vw, 40px); margin: 0 0 8px; letter-spacing: -0.02em; }
+.shop-hero p { margin: 0; color: var(--aic-muted, #5e636d); max-width: 560px; }
+.shop-search { margin-top: 24px; max-width: 640px; }
+.shop-inline { margin: 8px 0 32px; }
+.shop-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 16px; }
+.shop-card { display: flex; flex-direction: column; gap: 4px; padding: 14px; border-radius: 14px; background: var(--aic-surface, #fff); border: 1px solid var(--aic-border, #e6e8ec); color: inherit; text-decoration: none; font-size: 14px; }
+.shop-card span { color: var(--aic-muted, #5e636d); }
+.shop-card .shop-type { text-transform: capitalize; }
+.shop-card .shop-price { color: var(--aic-ink, #0b0d12); font-weight: 600; }
+.shop-tin { height: 90px; border-radius: 10px; margin-bottom: 8px; }
+.tin-black { background: linear-gradient(135deg, #5b3a29, #9c6644); }
+.tin-green { background: linear-gradient(135deg, #3f7d3a, #9bc472); }
+.tin-oolong { background: linear-gradient(135deg, #8a6d1f, #d8b45b); }
+.tin-white { background: linear-gradient(135deg, #d9d3c7, #f4efe6); }
+.tin-herbal { background: linear-gradient(135deg, #b5651d, #f2c46d); }
+.tin-chai { background: linear-gradient(135deg, #7a2e1d, #d17a3a); }
